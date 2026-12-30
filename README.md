@@ -1,5 +1,3 @@
-# Take Home Data Project Assignments
-
 | Project Link | Tools | Project Description | 
 |---|---|---|
 | 🚲 [Lyft - Demand for Electric Bicycles](https://github.com/nlawee/python_projects/blob/main/Lyft%20-%20Demand%20for%20Electric%20Bicycles/solution.ipynb) | Python, Pandas, Scipy, Scikit-learn, Matplotlib | Decode e-bike demand via non-parametric hypothesis tests and effect size analysis.  |
